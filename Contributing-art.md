@@ -26,6 +26,12 @@ Having said this much I'm not an artist and I'm not the one to decide what style
 
 As more opinions about long-term artistic goals for the project come up this page should be kept updated.
 
+# Priorities
+
+Artists can and should work on whatever they feel like doing. Here are a few suggestions:
+
+1. The **monster** images we have are pretty OK for now. We have a ton of monster and supporting more monsters is not always easy. A few of the images can certainly be improved - for example: current Medusa and Ghaele avatars are quite different from what they should look like on D&D. Googling for "d&d monster-name" will usually show you a ton of images as inspiration and you can [read more about each type of monster here](http://www.d20srd.org/indexes/monsters.htm). The next batch of monsters to be implemented is probably going to be these ones and probably all of them require images before they can be featured in-game: [[Monsters with reach]].
+
 more terrain types as per dnd
 
 specialimages
