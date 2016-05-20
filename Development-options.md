@@ -40,4 +40,4 @@ Below are descriptions for the less intuitive options:
 
 **cheat.period**: will force a certain time of day during battles. Possible values are: morning, noon, evening, night.
 
-**cheat.map**: all random battles will feature this map instead of choosing one based on current location. See Maps for the supported values.
+**cheat.map**: all random battles will feature this map instead of choosing one based on current location. See [[Maps]] for the supported values.
