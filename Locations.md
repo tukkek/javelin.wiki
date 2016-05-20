@@ -26,7 +26,7 @@ Not exactly a location but **caravans** sometimes travel from one city to anothe
 
 # Unique locations
 
-Each of these are only featured in a single spot per game. Usually they are usually safe from enemy troops.
+Each of these are only featured in a single spot per game. Usually they are safe from enemy troops and won't be captured or destroyed.
 
 The **artificer** allows a player to forge and sell artifacts.
 
