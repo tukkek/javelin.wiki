@@ -4,7 +4,7 @@ Javelin's look is super easy to change! After you download and unzip the game yo
 
 ## File organization
 
-The vast majority of the files inside the `avatar` folder are monster images. These files usually are the name of the monster in question in all lowercase and without spaces. For example: `purpleworm.png`. When there are many images for the same group of monsters the following helps keep the files together when browsing the folder: `spider.png` `spidersmall.png` spiderbig.png`.
+The vast majority of the files inside the `avatar` folder are monster images. These files usually are the name of the monster in question in all lowercase and without spaces. For example: `purpleworm.png`. When there are many images for the same group of monsters the following helps keep the files together when browsing the folder: `spider.png` `spidersmall.png` `spiderbig.png`.
 
 Besides the monster images there are also other types of images in this folded:
 
