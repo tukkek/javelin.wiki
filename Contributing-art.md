@@ -16,7 +16,15 @@ Besides the monster images there are also other types of images in this folded:
 
 # Art direction
 
-Javelin right now is a bit of a mess in the visual aspect due to using several sources for art, many with different styles. It would be great to recreate
+Javelin right now is a bit of a mess in the visual aspect due to using several sources for art, many with differing styles. It would be great to create an entire new set of images with a single style but that would be a pretty big task. Instead just picking individual files that can be improved or create from scratch is a much simpler task and is enough to bring the game forward step-by-step.
+
+In a broader sense I see two art styles Javelin can aspire to: one is fantastic and colorful like [circa-1990 Dungeons and Dragons](http://www.thievesguild.cc/images/art/0001.jpg) (another example [here](http://tohs.webs.com/Dragons%20of%20Despair%20-%20Clyde%20Caldwell.Jpg). The other is a grittier, more realistic and serious tone most games seem to be going for nowadays (from triple-A games like [The Witcher](https://i.kinja-img.com/gawker-media/image/upload/s--HQZCPSev--/c_scale,fl_progressive,q_80,w_800/18g58580918btjpg.jpg) and [Skyrim](http://www.geforce.com/sites/default/files-world/screenshots/elder-scrolls-v-skyrim/screenshot-2.jpg). Of course Javelin is not a 3D game but hopefully this comparison makes some sense.
+
+My personal preference is the more colorful and fantastic style because: 1. it is different from most games nowadays and variety is good, 2. it was a cool art style that was pretty much forgotten and deserves to be resurrected and 3. it more similar to older video-games from which Javelin draws a lot of inspiration from, like Final Fantasy and Phantasy Star.
+
+Having said this much I'm not an artist and I'm not the one to decide what style is best for the game. Since Javelin is still beginning we don't have to make this decision yet but it is an important thing to keep in mind while producing art since the ultimate goal is to have an unique, unified look-and-feel to the entire game.
+
+As more opinions about long-term artistic goals for the project come up this page should be kept updated.
 
 more terrain types as per dnd
 
@@ -35,3 +43,7 @@ different town sizes (with and without banners)
 maps
 
 2.0
+
+useful resources
+
+monster images
