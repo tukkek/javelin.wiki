@@ -1,4 +1,4 @@
-These are the current maps on Javelin. See [Development options] for more information.
+These are the current maps on Javelin. See [[Development options]] for more information.
 
 These values are simply the relative Java path to the Map class in question.
 
