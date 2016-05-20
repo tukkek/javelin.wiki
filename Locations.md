@@ -1,0 +1,37 @@
+# Common locations
+
+One or more of these will be created whenever a new game is started. New ones may appear as the game progresses as well. Enemy forces can capture and destroy some of these.
+
+A **dungeon** is an underground area of the world where the combats are harder but have extra treasure laying around.
+
+An **academy** allows a player to learn a few upgrades grouped by theme (for example: a certain set of martial arts maneuvers or upgrades focusing on ranged attacks).
+
+A **dwelling** allows a player to recruit one type of unit.
+
+A **guardian** is a single creature that guards an item.
+
+An **inn** allows a squad to rest there, much like a town.
+
+A **shrine** will offer a a rare spell or map knowledge.
+
+A **town** is the headquarters for the players. They can rest (heal) there, upgrade units, buy items and recruit new units. A player starts with one town and needs to conquer all other ones from enemies before they can be used normally. Enemy town will grow in size and power until they are conquered.
+
+A **lair** offers a battle. If the player can subdue the last standing enemy without killing it, it will then be captured and join the party.
+
+An **outpost** allows for vision of a wide area around it.
+
+A **portal** will transport a player to another region, usually close to another town. They can also be used to enter planar fights, which are an important step to winning the game. Some portals are invasion portals and will spawn enemies from time to time until closed by the player.
+
+Not exactly a location but caravans traves from one city to another. They can be visited and sell items.
+
+# Unique locations
+
+Each of these are only featured in a single spot per game. Usually they are usually safe from enemy troops.
+
+The **artificer** allows a player to forge and sell artifacts.
+
+The **Temple of Haxor** is a where a player can go to win the game. If they have enough rubies Haxor will also cast powerful spells for them in exchange for these.
+
+The **Mercenaries guild** allows a player to hire mercenaries, which are paid a certain amount in gold per day.
+
+The **Training hall** is a place where starting players can go to get experience and upgrades in a safer environment.
