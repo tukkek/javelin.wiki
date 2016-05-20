@@ -38,9 +38,13 @@ Artists can and should work on whatever they feel like doing. Here are a few sug
 
 4. The current **maps** are pretty simple which on one hand is good because they are easier to create and change when necessary but on the other hand makes the game visually boring. One simple idea to improve maps is to make each of them visually unique - most maps use the same tree for example (`terraintree.png`) but if each map features it's own type of tree it would make each of them feel more unique.
 
-2.0
+# The future
 
-useful resources
+Javelin 2.0 is going to be a total rewrite of the user interface code, providing players with a much more modern interface and support players to use the mouse as well as gamepads while playing. This is a lot of work but has to be done relatively soon. Since this will require rewriting a lot of screen code many of the more visual changes will be delayed until 2.0 to prevent them from having to be rewritten when making the change from the 1.x series to 2.0. Of course, if these features are high priority or easier to do without needing a later rewrite they won't have to wait until 2.0.
+
+# Useful resources
+
+Free game art collection (big download using the "download zip" button): https://github.com/saniv/free-game-art
 
 # Recommended preferences for artists
 
