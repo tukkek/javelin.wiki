@@ -1,4 +1,4 @@
-Welcome to the Javelin development wiki! You can find more info on the game here http://javelinrl.wordpress.com/
+Welcome to the Javelin development wiki! You can find general information about the game here: http://javelinrl.wordpress.com/
 
 Development information:
 
