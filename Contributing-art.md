@@ -1,4 +1,4 @@
-# Mods / skinds
+# Mods / skins
 
 Javelin look is super easy to change! After you download and unzip the game you will find a folder called `avatars` in your Javelin directory. All of the game art assets are here and each of them is a PNG image (32 pixels wide by 32 pixels tall). If you modify any of these images simply starting the game again will already take the changes into account.
 
@@ -34,17 +34,30 @@ Artists can and should work on whatever they feel like doing. Here are a few sug
 
 2. A few more **terrain** types need to be shown on the World map: hills and desert. This would make the game complete regarding d20 terrain types. It would also be cool to have variations summer and winter variations for all the world terrain images, which would let us create a season system for the game (featuring hot, temperate and cold seasons as per d20 rules).
 	
-3. World **locations** could be largely improved. You can find more information about each type of location here: [[Locations]].
-	
-cheat.map=show
-cheat.monster=goblin
+3. World **locations** could be largely improved. You can find more information about each type of location here: [[Locations]]. In specific towns would benefit from having different images as they grow from small to big (each of the new images needs both a normal version and one for when they are hosting tournaments).
 
-different town sizes (with and without banners)
-
-maps
+4. The current **maps** are pretty simple which on one hand is good because they are easier to create and change when necessary but on the other hand makes the game visually boring. One simple idea to improve maps is to make each of them visually unique - most maps use the same tree for example (`terraintree.png`) but if each map features it's own type of tree it would make each of them feel more unique.
 
 2.0
 
 useful resources
 
-monster images
+# Recommended preferences for artists
+
+See [[Development options]] for more iformation. Below are the suggested for artists. The lines can be enabled and disabled by putting and removing a hash character (#) at the start of the line.
+
+The last two can be disabled and altered as needed.
+
+`cheat.combat=false`
+
+`cheat.gold=9000`
+
+`cheat.world=show`
+
+`cheat.garrison=clear`
+
+`cheat.period=noon`
+
+`#cheat.monster=orc`
+
+`#cheat.map=forest.Dense`
