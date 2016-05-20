@@ -1,5 +1,7 @@
 There is a file called `preferences.properties` on Javelin's main folder. Alongside other user options you can enable some cheats there to help with testing the game.
 
+If you're on Windows try to avoid Notepad and use Wordpad, [Notepad++](https://notepad-plus-plus.org/) or any other decent text editor instead to change this file.
+
 Ideally this file should become a more user-friendly option screen by the 2.0 release.
 
 Note that some of these options can and will break certain aspects of the game if active. These are intended for development/testing purposes, not for cheating the gameplay - though certainly they can be used for that too at your own risk.
