@@ -22,7 +22,7 @@ An **outpost** allows for vision of a wide area around it.
 
 A **portal** will transport a player to another region, usually close to another town. They can also be used to enter planar fights, which are an important step to winning the game. Some portals are invasion portals and will spawn enemies from time to time until closed by the player.
 
-Not exactly a location but caravans traves from one city to another. They can be visited and sell items.
+Not exactly a location but **caravans** travel from one city to another. They can be visited and sell items.
 
 # Unique locations
 
