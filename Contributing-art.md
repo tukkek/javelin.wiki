@@ -6,9 +6,9 @@ Javelin's look is super easy to change! After you download and unzip the game yo
 
 The vast majority of the files inside the `avatar` folder are monster images. These files usually are the name of the monster in question in all lowercase and without spaces. For example: `purpleworm.png`. When there are many images for the same group of monsters the following helps keep the files together when browsing the folder: `spider.png` `spidersmall.png` `spiderbig.png`.
 
-Besides the monster images there are also other types of images in this folded:
+Besides the monster images there are also other types of images in this folder:
 
-* **Locations** are places the player can visit on the world map. For example: `locationtown.png`.
+* **[[Locations]]** are places the player can visit on the world map. For example: `locationtown.png`.
 
 * **Overlay** are images that are drawn on top of other images to represent temporary circumstances. For example: `overlayupgrading.png`.
 
@@ -16,13 +16,13 @@ Besides the monster images there are also other types of images in this folded:
 
 # Art direction
 
-Javelin right now is a bit of a mess in the visual aspect due to using several sources for art, many with differing styles. It would be great to create an entire new set of images with a single style but that would be a pretty big task. Instead just picking individual files that can be improved or create from scratch is a much simpler task and is enough to bring the game forward step-by-step.
+Javelin right now is a bit of a mess in the visual aspect due to using several sources for art, many with differing styles. It would be great to create an entire new set of images with a single style but that would be a pretty big task. Instead just picking individual files that can be improved or created from scratch is a much simpler task and is enough to bring the game forward step-by-step.
 
 In a broader sense I see two art styles Javelin can aspire to: one is fantastic and colorful like [circa-1990 Dungeons and Dragons](http://www.thievesguild.cc/images/art/0001.jpg) (another example [here](http://tohs.webs.com/Dragons%20of%20Despair%20-%20Clyde%20Caldwell.Jpg). The other is a grittier, more realistic and serious tone most games seem to be going for nowadays (from triple-A games like [The Witcher](https://i.kinja-img.com/gawker-media/image/upload/s--HQZCPSev--/c_scale,fl_progressive,q_80,w_800/18g58580918btjpg.jpg) and [Skyrim](http://www.geforce.com/sites/default/files-world/screenshots/elder-scrolls-v-skyrim/screenshot-2.jpg). Of course Javelin is not a 3D game but hopefully this comparison makes some sense.
 
-My personal preference is the more colorful and fantastic style because: 1. it is different from most games nowadays and variety is good, 2. it was a cool art style that was pretty much forgotten and deserves to be resurrected and 3. it more similar to older video-games from which Javelin draws a lot of inspiration from, like Final Fantasy and Phantasy Star.
+My personal preference is the more colorful and fantastic style because: 1. it is different from most games nowadays and variety is good, 2. it was a cool art style that was pretty much forgotten and deserves to be resurrected and 3. it's more similar to older video-games from which Javelin draws a lot of inspiration from, like Final Fantasy and Phantasy Star.
 
-Having said this much I'm not an artist and I'm not the one to decide what style is best for the game. Since Javelin is still beginning we don't have to make this decision yet but it is an important thing to keep in mind while producing art since the ultimate goal is to have an unique, unified look-and-feel to the entire game.
+Having said this much: I'm not an artist and I'm not the one to decide what style is best for the game. Since Javelin is still beginning we don't have to make this decision yet but it is an important thing to keep in mind while producing art since the ultimate goal is to have an unique, unified look-and-feel for the entire game.
 
 As more opinions about long-term artistic goals for the project come up this page should be kept updated.
 
@@ -30,17 +30,17 @@ As more opinions about long-term artistic goals for the project come up this pag
 
 Artists can and should work on whatever they feel like doing. Here are a few suggestions:
 
-1. The **monster** images we have are pretty OK for now. We have a ton of monster and supporting more monsters is not always easy. A few of the images can certainly be improved - for example: current Medusa and Ghaele avatars are quite different from what they should look like on D&D. Googling for "d&d monster-name" will usually show you a ton of images as inspiration and you can [read more about each type of monster here](http://www.d20srd.org/indexes/monsters.htm). The next batch of monsters to be implemented is probably going to be these ones and probably all of them require images before they can be featured in-game: [[Monsters with reach]].
+1. The **monster** images we have are pretty OK for now. We already have a ton of monsters to work on and supporting new monsters is not always easy. A few of the images can certainly be improved - for example: current Medusa and Ghaele avatars are quite different from what they should look like on D&D. Googling for "d&d monster-name" will usually show you a ton of images as inspiration and you can [read more about each type of monster here](http://www.d20srd.org/indexes/monsters.htm). The next batch of monsters to be implemented is probably going to be this one and all of them require images before they can be featured in-game: [[Monsters with reach]].
 
-2. A few more **terrain** types need to be shown on the World map: hills and desert. This would make the game complete regarding d20 terrain types. It would also be cool to have variations summer and winter variations for all the world terrain images, which would let us create a season system for the game (featuring hot, temperate and cold seasons as per d20 rules).
+2. A few more **terrain** types need to be shown on the World map: hills and desert. This would make the game complete regarding d20 terrain types. It would also be cool to have summer and winter variations for all the world terrain images, which would let us create a season system for the game (featuring hot, temperate and cold seasons as per d20 rules).
 	
-3. World **locations** could be largely improved. You can find more information about each type of location here: [[Locations]]. In specific towns would benefit from having different images as they grow from small to big (each of the new images needs both a normal version and one for when they are hosting tournaments).
+3. World **[[locations]]** could be largely improved. You can find more information about each type of location here: Locations. In specific towns would benefit from having different images as they grow from small to big (each of the new images needs both a normal version and one for when they are hosting tournaments).
 
-4. The current **maps** are pretty simple which on one hand is good because they are easier to create and change when necessary but on the other hand makes the game visually boring. One simple idea to improve maps is to make each of them visually unique - most maps use the same tree for example (`terraintree.png`) but if each map features it's own type of tree it would make each of them feel more unique.
+4. The current **maps** are pretty simple which on one hand is good because they are easier to create and change when necessary but on the other hand makes the game visually boring. One simple idea to improve maps is to make each of them more visually unique - most maps use the same tree for example (`terraintree.png`) but if each map features it's own type of tree it would make each of them feel more unique.
 
 # The future
 
-Javelin 2.0 is going to be a total rewrite of the user interface code, providing players with a much more modern interface and support players to use the mouse as well as gamepads while playing. This is a lot of work but has to be done relatively soon. Since this will require rewriting a lot of screen code many of the more visual changes will be delayed until 2.0 to prevent them from having to be rewritten when making the change from the 1.x series to 2.0. Of course, if these features are high priority or easier to do without needing a later rewrite they won't have to wait until 2.0.
+Javelin 2.0 is going to be a total rewrite of the user-interface code, providing players with a much more modern interface ([like this one](https://a.fsdn.com/con/app/proj/megamek/screenshots/screenshot_jungle.jpg)) and support using the mouse as well as gamepads while playing. This is a lot of work but has to be done relatively soon. Since this will require rewriting a lot of screen code many of the more visual changes will be delayed until 2.0 to prevent them from having to be rewritten when making the change from the 1.x series to 2.0. Of course, if these features are high priority or easier to do without needing a later rewrite they won't have to wait until 2.0.
 
 # Useful resources
 
@@ -48,7 +48,7 @@ Free game art collection (big download using the "download zip" button): https:/
 
 # Recommended preferences for artists
 
-See [[Development options]] for more iformation. Below are the suggested for artists. The lines can be enabled and disabled by putting and removing a hash character (#) at the start of the line.
+See [[Development options]] for more information. Below are the suggested for artists. The lines can be enabled and disabled by putting and removing a hash character (#) at the start of the line.
 
 The last two can be disabled and altered as needed.
 
