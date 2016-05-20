@@ -2,7 +2,7 @@ There is a file called `preferences.properties` on Javelin's main folder. Alongs
 
 Ideally this file should become a more user-friendly option screen by the 2.0 release.
 
-Note that some of these options can and will break certain aspects of the game if active. These are intended for development purposes, not for cheating the gameplay - though certainly they can be used for that too at your own risk.
+Note that some of these options can and will break certain aspects of the game if active. These are intended for development/testing purposes, not for cheating the gameplay - though certainly they can be used for that too at your own risk.
 
 Each line contains a `option.name=value` pair and can be disabled by putting a hash character (`#`) at the very beginning. To re-enable that line just remove the hash.
 
