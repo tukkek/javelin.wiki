@@ -19,7 +19,7 @@ These values are simply the relative Java path to the Map class in question.
 * `plain.Farm`
 * `plain.Grasslands`
 * `tyrant.Caves` - this is the map used for all battles that happen inside a Dungeon
-* `tyrant.DarkForest` - this is the map used for all battles that happen inside a Dungeon
-* `tyrant.Graveyard` - this is the map used for all battles that happen inside a Dungeon
-* `tyrant.Ruin` - this is the map used for all battles that happen inside a Dungeon
+* `tyrant.DarkForest`
+* `tyrant.Graveyard`
+* `tyrant.Ruin`
 * `Arena` - used in Training Hall sessions and Tournament exhibitions
