@@ -18,7 +18,7 @@ Besides the monster images there are also other types of images in this folder:
 
 Javelin right now is a bit of a mess in the visual aspect due to using several sources for art, many with differing styles. It would be great to create an entire new set of images with a single style but that would be a pretty big task. Instead just picking individual files that can be improved or created from scratch is a much simpler task and is enough to bring the game forward step-by-step.
 
-In a broader sense I see two art styles Javelin can aspire to: one is fantastic and colorful like [circa-1990 Dungeons and Dragons](http://www.thievesguild.cc/images/art/0001.jpg) (another example [here](http://tohs.webs.com/Dragons%20of%20Despair%20-%20Clyde%20Caldwell.Jpg). The other is a grittier, more realistic and serious tone most games seem to be going for nowadays (from triple-A games like [The Witcher](https://i.kinja-img.com/gawker-media/image/upload/s--HQZCPSev--/c_scale,fl_progressive,q_80,w_800/18g58580918btjpg.jpg) and [Skyrim](http://www.geforce.com/sites/default/files-world/screenshots/elder-scrolls-v-skyrim/screenshot-2.jpg). Of course Javelin is not a 3D game but hopefully this comparison makes some sense.
+In a broader sense I see two art styles Javelin can aspire to: one is fantastic and colorful like [circa-1990 Dungeons and Dragons](http://www.thievesguild.cc/images/art/0001.jpg) (another example [here](http://tohs.webs.com/Dragons%20of%20Despair%20-%20Clyde%20Caldwell.Jpg). The other is a grittier, more realistic and serious tone most games seem to be going for nowadays (such as triple-A games like [The Witcher](https://i.kinja-img.com/gawker-media/image/upload/s--HQZCPSev--/c_scale,fl_progressive,q_80,w_800/18g58580918btjpg.jpg) and [Skyrim](http://www.geforce.com/sites/default/files-world/screenshots/elder-scrolls-v-skyrim/screenshot-2.jpg)). Of course Javelin is not a 3D game but hopefully this comparison makes some sense.
 
 My personal preference is the more colorful and fantastic style because: 1. it is different from most games nowadays and variety is good, 2. it was a cool art style that was pretty much forgotten and deserves to be resurrected and 3. it's more similar to older video-games from which Javelin draws a lot of inspiration from, like Final Fantasy and Phantasy Star.
 
@@ -34,7 +34,7 @@ Artists can and should work on whatever they feel like doing. Here are a few sug
 
 2. A few more **terrain** types need to be shown on the World map: hills and desert. This would make the game complete regarding d20 terrain types. It would also be cool to have summer and winter variations for all the world terrain images, which would let us create a season system for the game (featuring hot, temperate and cold seasons as per d20 rules).
 	
-3. World **[[locations]]** could be largely improved. You can find more information about each type of location here: Locations. In specific towns would benefit from having different images as they grow from small to big (each of the new images needs both a normal version and one for when they are hosting tournaments).
+3. World **[[locations]]** could be largely improved (you can find more information about each type of location in this link). In specific towns would benefit from having different images as they grow from small to big (each of the new images needs both a normal version and one for when they are hosting tournaments).
 
 4. The current **maps** are pretty simple which on one hand is good because they are easier to create and change when necessary but on the other hand makes the game visually boring. One simple idea to improve maps is to make each of them more visually unique - most maps use the same tree for example (`terraintree.png`) but if each map features it's own type of tree it would make each of them feel more unique.
 
@@ -48,7 +48,7 @@ Free game art collection (big download using the "download zip" button): https:/
 
 # Recommended preferences for artists
 
-See [[Development options]] for more information. Below are the suggested for artists. The lines can be enabled and disabled by putting and removing a hash character (#) at the start of the line.
+See [[Development options]] for more information. Below are the suggested settings for artists. The lines can be enabled and disabled by putting and removing a hash character (#) at the start of the line.
 
 The last two can be disabled and altered as needed.
 
