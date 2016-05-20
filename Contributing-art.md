@@ -32,7 +32,7 @@ Artists can and should work on whatever they feel like doing. Here are a few sug
 
 1. The **monster** images we have are pretty OK for now. We have a ton of monster and supporting more monsters is not always easy. A few of the images can certainly be improved - for example: current Medusa and Ghaele avatars are quite different from what they should look like on D&D. Googling for "d&d monster-name" will usually show you a ton of images as inspiration and you can [read more about each type of monster here](http://www.d20srd.org/indexes/monsters.htm). The next batch of monsters to be implemented is probably going to be these ones and probably all of them require images before they can be featured in-game: [[Monsters with reach]].
 
-more terrain types as per dnd
+2. A few more **terrain** types need to be shown on the World map: hills and desert. This would make the game complete regarding d20 terrain types. It would also be cool to have variations summer and winter variations for all the world terrain images, which would let us create a season system for the game (featuring hot, temperate and cold seasons as per d20 rules).
 
 specialimages
 	location
