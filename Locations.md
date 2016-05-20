@@ -14,7 +14,7 @@ An **inn** allows a squad to rest there, much like a town.
 
 A **shrine** will offer a a rare spell or map knowledge.
 
-A **town** is the headquarters for the players. They can rest (heal) there, upgrade units, buy items and recruit new units. A player starts with one town and needs to conquer all other ones from enemies before they can be used normally. Enemy town will grow in size and power until they are conquered.
+A **town** is the headquarters for the players. They can rest (heal) there, upgrade units, buy items and recruit new units. A player starts with one town and needs to conquer all other ones from enemies before they can be used normally. Enemy town will grow in size and power until they are conquered. Towns sometimes host tournaments - in which case they use the `locationtournament.png` image instead.
 
 A **lair** offers a battle. If the player can subdue the last standing enemy without killing it, it will then be captured and join the party.
 
