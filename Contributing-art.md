@@ -1,6 +1,6 @@
 # Mods / skins
 
-Javelin look is super easy to change! After you download and unzip the game you will find a folder called `avatars` in your Javelin directory. All of the game art assets are here and each of them is a PNG image (32 pixels wide by 32 pixels tall). If you modify any of these images simply starting the game again will already take the changes into account.
+Javelin's look is super easy to change! After you download and unzip the game you will find a folder called `avatars` in your Javelin directory. All of the game art assets are here and each of them is a PNG image (32 pixels wide by 32 pixels tall). If you modify any of these images simply starting the game again will already take the changes into account.
 
 ## File organization
 
