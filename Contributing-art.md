@@ -14,6 +14,8 @@ Besides the monster images there are also other types of images in this folder:
 
 * **Terrain** are images that are used as the game background and for the environment during battles. For example: `terrainforestfloor.png`.
 
+* **Dungeon** images are used when drawing the inside of a dungeon - for example: `dungeonfloor.png` and `dungeonwall.png`. Images show during battles inside dungeons are considered *terrain* images instead.
+
 # Art direction
 
 Javelin right now is a bit of a mess in the visual aspect due to using several sources for art, many with differing styles. It would be great to create an entire new set of images with a single style but that would be a pretty big task. Instead just picking individual files that can be improved or created from scratch is a much simpler task and is enough to bring the game forward step-by-step.
