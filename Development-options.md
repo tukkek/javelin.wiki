@@ -1,4 +1,4 @@
-There is a file called `preferences.properties` on Javelin's main folder. Alongside other user options you can enable some cheats there to help with testing the game.
+There is a file called `preferences.properties` on Javelin's main folder. Alongside other user options you can enable some cheats there to help with testing the game. You can also edit this file from the game editor by pressing o outside of combat.
 
 If you're on Windows try to avoid Notepad and use Wordpad, [Notepad++](https://notepad-plus-plus.org/) or any other decent text editor instead to change this file.
 
