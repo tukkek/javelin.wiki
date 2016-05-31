@@ -30,6 +30,10 @@ Each line contains a `option.name=value` pair and can be disabled by putting a h
 
 `cheat.map=forest.Dense`
 
+`cheat.foes=1`
+
+`cheat.weather=storm`
+
 ***
 
 Below are descriptions for the less intuitive options:
@@ -43,3 +47,7 @@ Below are descriptions for the less intuitive options:
 **cheat.period**: will force a certain time of day during battles. Possible values are: morning, noon, evening, night.
 
 **cheat.map**: all random battles will feature this map instead of choosing one based on current location. See [[Maps]] for the supported values.
+
+**cheat.foes**: determines exact number of foes to appear on random encounters.
+
+**cheat.weather**: determines amount of rain. Possible values are: `dry`, `rain` and `storm`.
