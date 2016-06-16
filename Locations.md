@@ -20,22 +20,30 @@ A **lair** offers a battle. If the player can subdue the last standing enemy wit
 
 A **mages guild** is where units can learn spells. Each guild is specialized in a certain school of magic or a certain set of spells (for example: cure wounds).
 
+**Mines** are only found on mountains. The player can set up units there to mine gold over time.
+
 An **outpost** allows for vision of a wide area around it.
 
 A **portal** will transport a player to another region, usually close to another town. They can also be used to enter planar fights, which are an important step to winning the game. Some portals are invasion portals and will spawn enemies from time to time until closed by the player.
 
 In a **shrine** the monks will cast spells for you in exchange of a fee.
 
-A **town** is the headquarters for the players. They can rest (heal) there, upgrade units, buy items and recruit new units. A player starts with one town and needs to conquer all other ones from enemies before they can be used normally. Enemy town will grow in size and power until they are conquered. Towns sometimes host tournaments - in which case they use the `locationtournament.png` image instead.
+A **town** is the headquarters for the players. They can rest (heal) there, upgrade units, buy items and recruit new units. A player starts with one town and needs to conquer all other ones from enemies before they can be used normally. Enemy town will grow in size and power until they are conquered. Towns sometimes host tournaments - in which case they use the `locationtournament.png` image instead. Players can also extract Workers from a town to build improvements on the world map.
+
+A **trove** represent a certain type of resource bonus. A player must first win a battle and then choose his reward in the form of experience points, workers for Towns, gold, a Key or haxor rubies. Usually a single trove will only offer 2 options.
 
 # Unique locations
 
 Each of these are only featured in a single spot per game. Usually they are safe from enemy troops and won't be captured or destroyed.
 
-The **artificer** allows a player to forge and sell artifacts.
+The **Adventurers Guild** applies starting kits to player characters but takes an advancement in experience points.
+
+The **Artificer** allows a player to forge and sell artifacts.
 
 The **Temple of Haxor** is a where a player can go to win the game. If they have enough rubies Haxor will also cast powerful spells for them in exchange for these.
 
+The **Training hall** is a place where starting players can go to get experience and upgrades in a safer environment.
+
 The **Mercenaries guild** allows a player to hire mercenaries, which are paid a certain amount in gold per day.
 
-The **Training hall** is a place where starting players can go to get experience and upgrades in a safer environment.
+The **Summoning Circle** is the only place to directly learn summoning spells.
