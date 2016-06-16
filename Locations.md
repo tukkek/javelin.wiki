@@ -1,10 +1,14 @@
+Note that since this page is used for team coordination it may refer to some locations that are already in the game, but on a version that hasn't yet been released to the public.
+
 # Common locations
 
 One or more of these will be created whenever a new game is started. New ones may appear as the game progresses as well. Enemy forces can capture and destroy some of these.
 
-A **dungeon** is an underground area of the world where the combats are harder but have extra treasure laying around.
-
 An **academy** allows a player to learn a few upgrades grouped by theme (for example: a certain set of martial arts maneuvers or upgrades focusing on ranged attacks).
+
+Not exactly a location but **caravans** sometimes travel from one city to another. They can be visited and sell items.
+
+A **dungeon** is an underground area of the world where the combats are harder but have extra treasure laying around.
 
 A **dwelling** allows a player to recruit one type of unit.
 
@@ -12,17 +16,17 @@ A **guardian** is a single creature that guards an item.
 
 An **inn** allows a squad to rest there, much like a town.
 
-A **shrine** will offer a a rare spell or map knowledge.
-
-A **town** is the headquarters for the players. They can rest (heal) there, upgrade units, buy items and recruit new units. A player starts with one town and needs to conquer all other ones from enemies before they can be used normally. Enemy town will grow in size and power until they are conquered. Towns sometimes host tournaments - in which case they use the `locationtournament.png` image instead.
-
 A **lair** offers a battle. If the player can subdue the last standing enemy without killing it, it will then be captured and join the party.
+
+A **mages guild** is where units can learn spells. Each guild is specialized in a certain school of magic or a certain set of spells (for example: cure wounds).
 
 An **outpost** allows for vision of a wide area around it.
 
 A **portal** will transport a player to another region, usually close to another town. They can also be used to enter planar fights, which are an important step to winning the game. Some portals are invasion portals and will spawn enemies from time to time until closed by the player.
 
-Not exactly a location but **caravans** sometimes travel from one city to another. They can be visited and sell items.
+In a **shrine** the monks will cast spells for you in exchange of a fee.
+
+A **town** is the headquarters for the players. They can rest (heal) there, upgrade units, buy items and recruit new units. A player starts with one town and needs to conquer all other ones from enemies before they can be used normally. Enemy town will grow in size and power until they are conquered. Towns sometimes host tournaments - in which case they use the `locationtournament.png` image instead.
 
 # Unique locations
 
