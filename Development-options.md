@@ -8,6 +8,8 @@ Note that some of these options can and will break certain aspects of the game i
 
 Each line contains a `option.name=value` pair and can be disabled by putting a hash character (`#`) at the very beginning. To re-enable that line just remove the hash.
 
+Note that since this page is used for team coordination it may refer to some options that are already in the game, but on a version that hasn't yet been released to the public.
+
 ***
 
 `cheat.combat=false`
@@ -34,6 +36,8 @@ Each line contains a `option.name=value` pair and can be disabled by putting a h
 
 `cheat.weather=storm`
 
+`cheat.season=summer`
+
 ***
 
 Below are descriptions for the less intuitive options:
@@ -51,3 +55,5 @@ Below are descriptions for the less intuitive options:
 **cheat.foes**: determines exact number of foes to appear on random encounters.
 
 **cheat.weather**: determines amount of rain. Possible values are: `dry`, `rain` and `storm`.
+
+**cheat.season**: accepts `spring`, `summer`, `autumn` and `winter` (obviously).
