@@ -8,6 +8,8 @@ Note that some of these options can and will break certain aspects of the game i
 
 Each line contains a `option.name=value` pair and can be disabled by putting a hash character (`#`) at the very beginning. To re-enable that line just remove the hash.
 
+Most of these should work by configuring them via the in-game options configuration, without restarting the game (though in some cases you may need to press a key for the screen to update or move once for the game world to update). If that doesn't work you may need to restart the game (which should be fixed at some point).
+
 Note that since this page is used for team coordination it may refer to some options that are already in the game, but on a version that hasn't yet been released to the public.
 
 ***
