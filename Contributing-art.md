@@ -30,7 +30,7 @@ As more opinions about long-term artistic goals for the project come up this pag
 
 # Priorities
 
-Artists can and should work on whatever they feel like doing. Here are a few suggestions:
+Artists can and should work on whatever they feel like doing. Here are a few suggestions in no particular order:
 
 1. The **monster** images we have are pretty OK for now. We already have a ton of monsters to work on and supporting new monsters is not always easy. A few of the images can certainly be improved - for example: current Medusa and Ghaele avatars are quite different from what they should look like on D&D. Googling for "d&d monster-name" will usually show you a ton of images as inspiration and you can [read more about each type of monster here](http://www.d20srd.org/indexes/monsters.htm). The next batch of monsters to be implemented is probably going to be this one and all of them require images before they can be featured in-game: [[Monsters with reach]].
 
@@ -41,6 +41,8 @@ Artists can and should work on whatever they feel like doing. Here are a few sug
 4. The current **maps** are pretty simple which on one hand is good because they are easier to create and change when necessary but on the other hand makes the game visually boring. One simple idea to improve maps is to make each of them more visually unique - most maps use the same tree for example (`terraintree.png`) but if each map features it's own type of tree it would make each of them feel more unique.
 
 5. There is currently only one image that represents a **town**, regardless of its size. It would be nice though to have images for towns of different sizes (from smaller to bigger): hamlet, village, town, city... The exact number of images would be up for the artist that takes this task to decide because it's dependent on what can be done with the current 32x32 tile size (and available time to spend on this task). One detail here is that even now towns have two states (images): one when holding a tournament and other used normally (when no tournament is happening). The artist will either have to create additional tournament images for each size of town or a `locationtournament.png` that will work regardless of town size.
+
+6. There is a subsystem for **resources**, loosely similar to ones found in the Heroes of Might and Magic/Civilization games, which the player can just walk by and collect to enhance their economy (like [the gold, wood, ore and sulfur cauldron you can see on this image](http://cs408616.vk.me/v408616864/7946/_AWmyEHsosQ.jpg)). In Javelin certain types of terrain would generate resources at regular intervals if conditions are right. These would be: wood (forest), ore (mountains), fish (sea), game/herd (plains), crops/farm (hills). The idea is that when a resource is available the entire terrain tile would change - for example, a normal hill tile would become a "farm" hill tile - until the player picks up the resources. Not only this makes for an interesting change from normal points of interest in the map (like towns, dungeons, etc. which are overlays) but it also makes the entire world map look a lot more interesting, rich and varied - hopefully becoming less "static" and "plain" as resources are generated. Programming-wise this should be easy to create but the alternate terrain tiles are the prerequisite here.
 
 # The future
 
