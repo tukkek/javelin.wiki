@@ -12,6 +12,16 @@ Most of these should work by configuring them via the in-game options configurat
 
 Note that since this page is used for team coordination it may refer to some options that are already in the game, but on a version that hasn't yet been released to the public.
 
+# Debug mode
+
+There are other tools that are not options but can help in testing the game. For this you need to add `-Ddebug=true` to your `javelin.bat` or command line when launching the game. Note that debug mode is intended for developing the game, not just testing so other behaviors may change as well and the game is going to be slower because more information is gathered, more sanity checks are made, etc.
+
+1. If you try to withdraw from battle while engaged with an opponent you can just automatically end the battle. For this you need to have debug mode enabled .
+
+2. You are always able to **w**ork (world action) even if you don't have Workers in your squad.
+
+# Options list
+
 ***
 
 `cheat.combat=false`
