@@ -34,7 +34,7 @@ Artists can and should work on whatever they feel like doing. Here are a few sug
 
 1. The **monster** images we have are pretty OK for now. We already have a ton of monsters to work on and supporting new monsters is not always easy. A few of the images can certainly be improved - for example: current Medusa and Ghaele avatars are quite different from what they should look like on D&D. Googling for "d&d monster-name" will usually show you a ton of images as inspiration and you can [read more about each type of monster here](http://www.d20srd.org/indexes/monsters.htm). There are also some images that are shared by more than one type of monster, is this case new tiles would be welcome: [[Shared monster images]]. The next batch of monsters to be implemented is probably going to be this one and all of them require images before they can be featured in-game: [[Monsters with reach]].
 
-2. It would also be cool to have summer/winter/autumn/spring variations for all the world terrain images, which would let us create a season system for the game.
+2. It would also be cool to have summer/winter/autumn/spring variations for all the world **terrain** images.
 	
 3. World **[[locations]]** could be largely improved (you can find more information about each type of location in this link). In specific towns would benefit from having different images as they grow from small to big (each of the new images needs both a normal version and one for when they are hosting tournaments).
 
