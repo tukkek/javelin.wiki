@@ -1,4 +1,4 @@
-These files are being used by more than one time of monster. This is fine because the monsters are similar enough but of course it would be preferred to have individual files for each one:
+These files are being used by more than one type of monster. This is fine because the monsters are similar enough but of course it would be preferred to have individual files for each one:
 
     airelemental.png - Small air elemental, Medium air elemental
     blackdragon1650.png - Young black dragon, Juvenile black dragon
