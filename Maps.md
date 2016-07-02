@@ -2,24 +2,24 @@ These are the current maps on Javelin. See [[Development options]] for more info
 
 These values are simply the relative Java path to the Map class in question.
 
-* `desert.Rocky`
-* `desert.Sandy`
-* `desert.tundra`
-* `forest.Sparse`
-* `forest.Medium`
-* `forest.Dense`
-* `hill.Gentle`
-* `hill.Rugged`
-* `marsh.Moor`
-* `marsh.Swamp`
-* `mountain.Forbidding`
-* `mountain.Meadow`
-* `mountain.Rugged`
-* `plain.Battlefield`
-* `plain.Farm`
-* `plain.Grasslands`
-* `tyrant.Caves` - this is the map used for all battles that happen inside a Dungeon
-* `tyrant.DarkForest`
-* `tyrant.Graveyard`
-* `tyrant.Ruin`
-* `Arena` - used in Training Hall sessions and Tournament exhibitions
+    desert.Rocky
+    desert.Sandy
+    desert.tundra
+    forest.Sparse
+    forest.Medium
+    forest.Dense
+    hill.Gentle
+    hill.Rugged
+    marsh.Moor
+    marsh.Swamp
+    mountain.Forbidding
+    mountain.Meadow
+    mountain.Rugged
+    plain.Battlefield
+    plain.Farm
+    plain.Grasslands
+    tyrant.Caves - this is the map used for all battles that happen inside a Dungeon
+    tyrant.DarkForest
+    tyrant.Graveyard
+    tyrant.Ruin
+    Arena - used in Training Hall sessions and Tournament exhibitions
