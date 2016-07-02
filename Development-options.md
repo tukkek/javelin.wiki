@@ -16,9 +16,9 @@ Note that since this page is used for team coordination it may refer to some opt
 
 There are other tools that are not options but can help in testing the game. For this you need to add `-Ddebug=true` to your `javelin.bat` or command line when launching the game. Note that debug mode is intended for developing the game, not just testing so other behaviors may change as well and the game is going to be slower because more information is gathered, more sanity checks are made, etc.
 
-1. If you try to withdraw from battle while engaged with an opponent you can just automatically end the battle. For this you need to have debug mode enabled .
+1. If you try to withdraw from battle while engaged with an opponent you can just automatically end the battle.
 
-2. You are always able to **w**ork (world action) even if you don't have Workers in your squad.
+2. You are always able to **w**ork (world action) even if you don't have Workers in your squad. This can help by letting you build inns for example to rest anywhere on the map.
 
 # Options list
 
