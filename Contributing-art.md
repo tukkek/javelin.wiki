@@ -36,7 +36,7 @@ Artists can and should work on whatever they feel like doing. Here are a few sug
 
 2. It would also be cool to have summer/winter/autumn/spring variations for all the world **terrain** images.
 	
-3. World **[[locations]]** could be largely improved (you can find more information about each type of location in this link). In specific towns would benefit from having different images as they grow from small to big (each of the new images needs both a normal version and one for when they are hosting tournaments).
+3. World **[[locations]]** could be largely improved (you can find more information about each type of location in this link). In specific, towns would benefit from having different images as they grow from small to big (each of the new images needs both a normal version and one for when they are hosting tournaments).
 
 4. The current **maps** are pretty simple which on one hand is good because they are easier to create and change when necessary but on the other hand makes the game visually boring. One simple idea to improve maps is to make each of them more visually unique - most maps use the same tree for example (`terraintree.png`) but if each map features it's own type of tree it would make each of them feel more unique.
 
