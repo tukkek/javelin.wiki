@@ -6,4 +6,4 @@ Development information:
 
 2. [[Contributing art]]
 
-3. [[Development options]] (cheating)
+3. [[Development options]] (cheats)
