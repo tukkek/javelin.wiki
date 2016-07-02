@@ -12,7 +12,7 @@ These values are simply the relative Java path to the Map class in question.
 * `hill.Rugged`
 * `marsh.Moor`
 * `marsh.Swamp`
-* `mountain.Forbidding` - currently disabled (supported but not generated during normal gameplay)
+* `mountain.Forbidding`
 * `mountain.Meadow`
 * `mountain.Rugged`
 * `plain.Battlefield`
