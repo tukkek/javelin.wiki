@@ -50,6 +50,8 @@ There are other tools that are not options but can help in testing the game. For
 
 `cheat.season=summer`
 
+`cheat.temples=unlock`
+
 ***
 
 Below are descriptions for the less intuitive options:
@@ -69,3 +71,5 @@ Below are descriptions for the less intuitive options:
 **cheat.weather**: determines amount of rain. Possible values are: `dry`, `rain` and `storm`.
 
 **cheat.season**: accepts `spring`, `summer`, `autumn` and `winter` (obviously).
+
+**cheat.temples**: when this line is present Temples will automatically unlock as you approach them.
