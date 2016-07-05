@@ -30,7 +30,7 @@ There are other tools that are not options but can help in testing the game. For
 
 `cheat.gold=9000`
 
-`cheat.haxor=9000`
+`cheat.rubies=9000`
 
 `cheat.labor=9000`
 
