@@ -40,7 +40,7 @@ The **Adventurers Guild** applies starting kits to player characters but takes a
 
 The **Artificer** allows a player to forge and sell artifacts.
 
-The **Temples** are 7 ancient abandoned structures that hold a powerful Relic. Each is locked and need to be unlocked by a key, by lockpicking skills or brute force. Temples are basically multi-level, permanent Dungeons. They provide the Relics and Rubies that you need to win the game. When creating the world temples are randomly assigned a progressive difficulty order (roughly from level 3 to 20).
+The **Temples** are 7 ancient abandoned structures that hold a powerful Relic. Each is locked and need to be unlocked by a key, by lockpicking skills or brute force. Temples are basically multi-level, permanent Dungeons. They provide the Relics and Rubies that you need to win the game. When creating the world, temples are randomly assigned a progressive difficulty order (roughly from level 3 to 20).
 
 The **Tower of Haxor** is a where a player can go to win the game. If they have enough rubies Haxor will also cast powerful spells for them in exchange for these. Haxor also allows you to win the game by completing his demands.
 
