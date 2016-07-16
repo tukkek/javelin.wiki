@@ -24,7 +24,7 @@ A **mages guild** is where units can learn spells. Each guild is specialized in 
 
 An **outpost** allows for vision of a wide area around it.
 
-A **portal** will transport a player to another region, usually close to another town. They can also be used to enter planar fights, which are an important step to winning the game. Some portals are invasion portals and will spawn enemies from time to time until closed by the player.
+A **portal** will transport a player to another region, usually close to another town. Some portals are invasion portals and will spawn enemies from time to time until closed by the player.
 
 In a **shrine** the monks will cast spells for you in exchange of a fee.
 
