@@ -28,9 +28,9 @@ A **portal** will transport a player to another region, usually close to another
 
 In a **shrine** the monks will cast spells for you in exchange of a fee.
 
-A **town** is the headquarters for the players. They can rest (heal) there, upgrade units, buy items and recruit new units. A player starts with one town and needs to conquer all other ones from enemies before they can be used normally. Enemy town will grow in size and power until they are conquered. Towns sometimes host tournaments - in which case they use the `locationtournament.png` image instead. Players can also extract Workers from a town to build improvements on the world map.
+A **town** is the headquarters for the players. They can rest (heal) there, upgrade units, buy items and recruit new units. A player starts with one town and needs to conquer other ones from enemies before they can be used normally. Enemy town will grow in size and power until they are conquered. Towns sometimes host tournaments - in which case they use the `locationtournament.png` image instead. Players can also extract Workers from a town to build improvements on the world map.
 
-A **trove** represent a certain type of resource bonus. A player must first win a battle and then choose his reward in the form of experience points, workers for Towns, gold, a Key or haxor rubies. Usually a single trove will only offer 2 options.
+A **trove** represents a certain type of resource bonus. A player must first win a battle and then choose his reward in the form of experience points, workers for Towns, gold, a Key or haxor rubies. Usually a single trove will only offer 2 options.
 
 # Unique locations
 
