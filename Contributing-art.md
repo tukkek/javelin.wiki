@@ -14,7 +14,7 @@ Besides the monster images there are also other types of images in this folder:
 
 * **Terrain** are images that are used as the game background and for the environment during battles. For example: `terrainforestfloor.png`.
 
-* **Dungeon** images are used when drawing the inside of a dungeon - for example: `dungeonfloor.png` and `dungeonwall.png`. Images show during battles inside dungeons are considered *terrain* images instead.
+* **Dungeon** images are used when drawing the inside of a dungeon - for example: `dungeonfloor.png` and `dungeonwall.png`. Images show during battles inside dungeons are considered *terrain* images instead. Images related to the dungeons in the seven Temples are also organized here.
 
 # Art direction
 
