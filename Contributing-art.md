@@ -54,6 +54,8 @@ Javelin 2.0 is going to be a total rewrite of the user-interface code, providing
 
 Free game art collection (big download using the "download zip" button): https://github.com/saniv/free-game-art
 
+TomeTik tiles library http://pousse.rapiere.free.fr/tome/
+
 # Recommended preferences for artists
 
 See [[Development options]] for more information. Below are the suggested settings for artists. The lines can be enabled and disabled by putting and removing a hash character (#) at the start of the line.
