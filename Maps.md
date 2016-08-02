@@ -18,8 +18,10 @@ These values are simply the relative Java path to the Map class in question.
     plain.Battlefield
     plain.Farm
     plain.Grasslands
-    tyrant.Caves - this is the map used for all battles that happen inside a Dungeon
-    tyrant.DarkForest
-    tyrant.Graveyard
-    tyrant.Ruin
+    underground.BigCave
+    underground.Caves
+    underground.Floor
+    underground.Maze
+    underground.Pit
     Arena - used in Training Hall sessions and Tournament exhibitions
+    Water - used when swimming
