@@ -22,39 +22,25 @@ There are other tools that are not options but can help in testing the game. For
 
 # Options list
 
-***
-
-`cheat.combat=false`
-
-`cheat.xp=9000`
-
-`cheat.gold=9000`
-
-`cheat.rubies=9000`
-
-`cheat.labor=9000`
-
-`cheat.world=show`
-
-`cheat.garrison=clear`
-
-`cheat.monster=orc`
-
-`cheat.period=noon`
-
-`cheat.map=forest.Dense`
-
-`cheat.foes=1`
-
-`cheat.weather=storm`
-
-`cheat.season=summer`
-
-`cheat.temples=unlock`
-
-***
+    cheat.combat=false
+    cheat.xp=9000
+    cheat.gold=9000
+    cheat.rubies=9000
+    cheat.labor=9000
+    cheat.coins=9000
+    cheat.world=show
+    cheat.garrison=clear
+    cheat.monster=orc
+    cheat.period=noon
+    cheat.map=forest.Dense
+    cheat.foes=1
+    cheat.weather=storm
+    cheat.season=summer
+    cheat.temples=unlock
 
 Below are descriptions for the less intuitive options:
+
+**Resources**: `cheat.rubies` applies to the Tower of Haxor, `cheat.labor` to Town labor, and `cheat.coins` to Arena coins.
 
 **cheat.world**: when active will show the entire world screen.
 
