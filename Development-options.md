@@ -26,7 +26,7 @@ There are other tools that are not options but can help in testing the game. For
     cheat.xp=9000
     cheat.gold=9000
     cheat.rubies=9000
-    cheat.labor=9000
+    cheat.labor=false
     cheat.coins=9000
     cheat.world=show
     cheat.garrison=clear
@@ -59,3 +59,5 @@ Below are descriptions for the less intuitive options:
 **cheat.season**: accepts `spring`, `summer`, `autumn` and `winter` (obviously).
 
 **cheat.temples**: when this line is present Temples will automatically unlock as you approach them.
+
+**cheat.labor**: when selecting work form the town management screen, those are done automatically.
