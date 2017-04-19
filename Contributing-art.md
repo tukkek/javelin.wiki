@@ -28,7 +28,7 @@ Having said this much: I'm not an artist and I'm not the one to decide what styl
 
 As more opinions about long-term artistic goals for the project come up this page should be kept updated.
 
-# What do I do?
+# So, what do I do?
 
 Artists can and should work on whatever they feel like doing. If you need some ideas, though, many can be found as [issues labeled as "art" on the GitHub project page](https://github.com/tukkek/javelin/labels/Art). Note that some of those issues are initially vague - you can ask for more details and direction by writing a comment on any of them (you will need to have or create a free GitHub account for that). Feel free also to create a new issue if you need anything (advice, opinions, ideas, feedback, etc) that isn't covered by any previously existing issue in there!
 
@@ -44,7 +44,7 @@ TomeTik tiles library http://pousse.rapiere.free.fr/tome/
 
 When working with monster images, two resources are very helpful: one is using a [Google Images search](https://images.google.com/) for "D&D monster-name" (for example: [D&D orc](https://www.google.com.br/search?q=d%26d+orc&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi70Pbs7LDTAhUBjpAKHSdoCnYQ_AUICCgB&biw=1366&bih=714)). The other one is reading the official monster description that can be found on the SRD http://www.d20srd.org/indexes/monsters.htm
 
-# Recommended preferences for artists
+# Recommended options for artists
 
 See [[Development options]] for more information. Below are the suggested settings for artists. The lines can be enabled and disabled by putting and removing a hash character (#) at the start of the line.
 
