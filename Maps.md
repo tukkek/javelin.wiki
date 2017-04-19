@@ -1,6 +1,6 @@
 These are the current maps on Javelin. See [[Development options]] for more information.
 
-These values are simply the relative Java path to the Map class in question.
+These values are simply the relative Java path to the Map class in question, so you can find the most up-to-date list here https://github.com/tukkek/javelin/tree/master/javelin/controller/terrain/map
 
     desert.Rocky
     desert.Sandy
