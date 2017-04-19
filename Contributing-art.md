@@ -28,23 +28,9 @@ Having said this much: I'm not an artist and I'm not the one to decide what styl
 
 As more opinions about long-term artistic goals for the project come up this page should be kept updated.
 
-# Priorities
+# What do I do?
 
-Artists can and should work on whatever they feel like doing. Here are a few suggestions in no particular order:
-
-1. The **monster** images we have are pretty OK for now. We already have a ton of monsters to work on and supporting new monsters is not always easy. A few of the images can certainly be improved - for example: current Medusa and Ghaele avatars are quite different from what they should look like on D&D. Googling for "d&d monster-name" will usually show you a ton of images as inspiration and you can [read more about each type of monster here](http://www.d20srd.org/indexes/monsters.htm). There are also some images that are shared by more than one type of monster, is this case new tiles would be welcome: [[Shared monster images]]. The next batch of monsters to be implemented is probably going to be this one and all of them require images before they can be featured in-game: [[Monsters with reach]].
-
-2. It would also be cool to have summer/winter/autumn/spring variations for all the world **terrain** images.
-	
-3. World **[[locations]]** could be largely improved (you can find more information about each type of location in this link).
-
-4. The current **maps** are pretty simple which on one hand is good because they are easier to create and change when necessary but on the other hand makes the game visually boring. One simple idea to improve maps is to make each of them more visually unique - most maps use the same tree for example (`terraintree.png`) but if each map features it's own type of tree, ground and obstacle tiles it would make each of them feel more unique.
-
-5. There is currently only one image that represents a **town**, regardless of its size. It would be nice though to have images for towns of different sizes (from smaller to bigger): hamlet, village, town, city... The exact number of images would be up for the artist that takes this task to decide because it's dependent on what can be done with the current 32x32 tile size (and available time to spend on this task). One detail here is that even now towns have two states (images): one when holding a tournament and other used normally (when no tournament is happening). The artist will either have to create additional tournament images for each size of town or a `locationtournament.png` that will work regardless of town size.
-
-6. There is a subsystem for **resources** planned, loosely similar to ones found in the Heroes of Might and Magic games, which the player can just walk by and collect to enhance their economy (like [the gold, wood, ore and sulfur cauldron you can see on this image](http://cs408616.vk.me/v408616864/7946/_AWmyEHsosQ.jpg)). It's also a throw-back to the Civilzation series and Master of Magic where nearby resources will enhance your town's productivity. In Javelin certain types of terrain would generate resources at regular intervals if conditions are right. These would be: wood (forest), ore (mountains), fish (sea), game/herd (plains), crops/farm (hills). The idea is that when a resource is available the entire terrain tile would change - for example, a normal hill tile would become a "farm" hill tile - until the player picks up the resources. Not only this makes for an interesting change from normal points of interest in the map (like towns, dungeons, etc. which are overlays) but it also makes the entire world map look a lot more interesting, rich and varied - hopefully becoming less "static" and "plain" as resources are generated. Programming-wise this should be very easy to create but the alternate terrain tiles are the prerequisite here.
-
-7. _(This is partly done but can be greatly improved)_ Now that **Temples** are a big part of the game it would be nice to make them distinct from each other (and normal dungeons) visually. This should be pretty simple to do: just creating alternate `dungeonfloor.png` and `dungeonwall.png` files should be enough (for example: `dungeonfloorfiretemple.png` and `dungeonwallearthtemple.png`). Some of the existing files can even be leveraged for this purpose (like `terrainforestfloor.png` could be used as `dungeonfloorearthtemple.png`). Of course if an artist wants to go ahead and produce variant Chest, Stairs, Fountain and other images for Temples as well it would be welcome. You can read more about temples in the [[Locations]] page.
+Artists can and should work on whatever they feel like doing. If you need some ideas, though, many can be found as [issues labeled as "art" on the GitHub project page](https://github.com/tukkek/javelin/labels/Art). Note that some of those issues are initially vague - you can ask for more details and direction by writing a comment on any of them (you will need to have or create a free GitHub account for that). Feel free also to create a new issue if you need anything (advice, opinions, ideas, feedback, etc) that isn't covered by any previously existing issue in there!
 
 # The future
 
@@ -55,6 +41,8 @@ Javelin 2.0 is going to be a total rewrite of the user-interface code, providing
 Free game art collection (big download using the "download zip" button): https://github.com/saniv/free-game-art
 
 TomeTik tiles library http://pousse.rapiere.free.fr/tome/
+
+When working with monster images, two resources are very helpful: one is using a Google Images search for "D&D monster-name" (for example: D&D orc). The other one is reading the official monster description that can be found on the SRD http://www.d20srd.org/indexes/monsters.htm
 
 # Recommended preferences for artists
 
