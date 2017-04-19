@@ -42,7 +42,7 @@ Free game art collection (big download using the "download zip" button): https:/
 
 TomeTik tiles library http://pousse.rapiere.free.fr/tome/
 
-When working with monster images, two resources are very helpful: one is using a Google Images search for "D&D monster-name" (for example: D&D orc). The other one is reading the official monster description that can be found on the SRD http://www.d20srd.org/indexes/monsters.htm
+When working with monster images, two resources are very helpful: one is using a [Google Images search](https://images.google.com/) for "D&D monster-name" (for example: [D&D orc](https://www.google.com.br/search?q=d%26d+orc&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi70Pbs7LDTAhUBjpAKHSdoCnYQ_AUICCgB&biw=1366&bih=714)). The other one is reading the official monster description that can be found on the SRD http://www.d20srd.org/indexes/monsters.htm
 
 # Recommended preferences for artists
 
