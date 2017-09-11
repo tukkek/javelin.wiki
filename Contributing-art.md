@@ -32,6 +32,14 @@ As more opinions about long-term artistic goals for the project come up this pag
 
 Artists can and should work on whatever they feel like doing. If you need some ideas, though, many can be found as [issues labeled as "art" on the GitHub project page](https://github.com/tukkek/javelin/labels/Art). Note that some of those issues are initially vague - you can ask for more details and direction by writing a comment on any of them (you will need to have or create a free GitHub account for that). Feel free also to create a new issue if you need anything (advice, opinions, ideas, feedback, etc) that isn't covered by any previously existing issue in there!
 
+# Communication
+
+Currently, the best way to communicate with the development team is through Discord. If you don't use or like Discord though you can always send in an email or make a post in our subreddit:
+
+* Discord https://discord.gg/Eh6SxsV
+* Javelin at reddit https://www.reddit.com/r/javelinrl
+* or write a message to javelinrl@gmail.com
+
 # The future
 
 Javelin 2.0 is going to be a total rewrite of the user-interface code, providing players with a much more modern interface ([like this one](https://a.fsdn.com/con/app/proj/megamek/screenshots/screenshot_jungle.jpg)) and support using the mouse as well as gamepads while playing. This is a lot of work but has to be done relatively soon. Since this will require rewriting a lot of screen code many of the more visual changes will be delayed until 2.0 to prevent them from having to be rewritten when making the change from the 1.x series to 2.0. Of course, if these features are high priority or easier to do without needing a later rewrite they won't have to wait until 2.0.
