@@ -20,7 +20,7 @@ Besides the monster images there are also other types of images in this folder:
 
 * When creating an image, most artists will be tempted to use the entire 32x32 canvas. This will result in a very "big" feeling when the image makes it into the game because only the largest Locations and Monsters use the entire canvas. If you're working on a normal-sized feature, make sure to start off by comparing it to another image of roughly the same desired size from the `avatars` folder.
 
-* The most recent images have been made using the EDG32 color palette. This isn't by any means a requirement but perhaps a starting point for artists. If you're using [Aseprite](http://store.steampowered.com/app/431730/Aseprite/), the palette comes built-in with the program - if you're using something else you can find a reference [here](https://twitter.com/endesga/status/778350776443777024).
+* The most recent images have been made using the EDG32 color palette. This isn't by any means a requirement but perhaps a starting point for artists. If you're using [Aseprite](http://store.steampowered.com/app/431730/Aseprite/), the palette comes built-in with the program - if you're using something else you can find a reference [here](https://cdn.discordapp.com/attachments/355086690303606784/361972025826476042/EDG32.png).
 
 # Art direction
 
