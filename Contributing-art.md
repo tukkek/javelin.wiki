@@ -16,6 +16,10 @@ Besides the monster images there are also other types of images in this folder:
 
 * **Dungeon** images are used when drawing the inside of a dungeon - for example: `dungeonfloor.png` and `dungeonwall.png`. Images show during battles inside dungeons are considered *terrain* images instead. Images related to the dungeons in the seven Temples are also organized here.
 
+# So, what do I do?
+
+Artists can and should work on whatever they feel like doing. If you need some ideas, though, many can be found as [issues labeled as "art" on the GitHub project page](https://github.com/tukkek/javelin/labels/Art). Note that some of those issues are initially vague - you can ask for more details and direction by writing a comment on any of them (you will need to have or create a free GitHub account for that). Feel free also to create a new issue if you need anything (advice, opinions, ideas, feedback, etc) that isn't covered by any previously existing issue in there!
+
 # Considerations
 
 * When creating an image, most artists will be tempted to use the entire 32x32 canvas. This will result in a very "big" feeling when the image makes it into the game because only the largest Locations and Monsters use the entire canvas. If you're working on a normal-sized feature, make sure to start off by comparing it to another image of roughly the same desired size from the `avatars` folder.
@@ -33,10 +37,6 @@ My personal preference is the more colorful and fantastic style because: 1. it i
 Having said this much: I'm not an artist and I'm not the one to decide what style is best for the game. Since Javelin is still beginning we don't have to make this decision yet but it is an important thing to keep in mind while producing art since the ultimate goal is to have an unique, unified look-and-feel for the entire game.
 
 As more opinions about long-term artistic goals for the project come up this page should be kept updated.
-
-# So, what do I do?
-
-Artists can and should work on whatever they feel like doing. If you need some ideas, though, many can be found as [issues labeled as "art" on the GitHub project page](https://github.com/tukkek/javelin/labels/Art). Note that some of those issues are initially vague - you can ask for more details and direction by writing a comment on any of them (you will need to have or create a free GitHub account for that). Feel free also to create a new issue if you need anything (advice, opinions, ideas, feedback, etc) that isn't covered by any previously existing issue in there!
 
 # Communication
 
