@@ -16,6 +16,12 @@ Besides the monster images there are also other types of images in this folder:
 
 * **Dungeon** images are used when drawing the inside of a dungeon - for example: `dungeonfloor.png` and `dungeonwall.png`. Images show during battles inside dungeons are considered *terrain* images instead. Images related to the dungeons in the seven Temples are also organized here.
 
+# Considerations
+
+* When creating an image, most artists will be tempted to use the entire 32x32 canvas. This will result in a very "big" feeling when the image makes it into the game because only the largest Locations and Monsters use the entire canvas. If you're working on a normal-sized feature, make sure to start off by comparing it to another image of roughly the same desired size from the `avatars` folder.
+
+* The most recent images have been made using the EDG32 color palette. This isn't by any means a requirement but perhaps a starting point for artists. If you're using [Aseprite](http://store.steampowered.com/app/431730/Aseprite/), the palette comes built-in with the program - if you're using something else you can find a reference [here](https://twitter.com/endesga/status/778350776443777024).
+
 # Art direction
 
 Javelin right now is a bit of a mess in the visual aspect due to using several sources for art, many with differing styles. It would be great to create an entire new set of images with a single style but that would be a pretty big task. Instead just picking individual files that can be improved or created from scratch is a much simpler task and is enough to bring the game forward step-by-step.
