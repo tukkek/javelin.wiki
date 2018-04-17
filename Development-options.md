@@ -25,7 +25,6 @@ There are other tools that are not options but can help in testing the game. For
     cheat.combat=false
     cheat.xp=9000
     cheat.gold=9000
-    cheat.rubies=9000
     cheat.labor=false
     cheat.coins=9000
     cheat.world=show
@@ -40,7 +39,7 @@ There are other tools that are not options but can help in testing the game. For
 
 Below are descriptions for the less intuitive options:
 
-**Resources**: `cheat.rubies` applies to the Tower of Haxor, `cheat.labor` to Town labor, and `cheat.coins` to Arena coins.
+**Resources**: ``cheat.labor` applies to Town labor, and `cheat.coins` to Arena coins.
 
 **cheat.world**: when active will show the entire world screen.
 
