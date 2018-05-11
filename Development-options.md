@@ -26,32 +26,20 @@ There are other tools that are not options but can help in testing the game. For
     cheat.xp=9000
     cheat.gold=9000
     cheat.labor=false
-    cheat.coins=9000
     cheat.world=show
-    cheat.garrison=clear
-    cheat.monster=orc
     cheat.period=noon
-    cheat.map=forest.Dense
-    cheat.foes=1
     cheat.weather=storm
     cheat.season=summer
     cheat.temples=unlock
+    cheat.doors=unlock
 
 Below are descriptions for the less intuitive options:
 
-**Resources**: ``cheat.labor` applies to Town labor, and `cheat.coins` to Arena coins.
+**Resources**: `cheat.gold` gives that amount gold to player Squads, `cheat.xp` does the same with experience points and `cheat.labor` will result in Town projects being completed as soon as they are manually started.
 
 **cheat.world**: when active will show the entire world screen.
 
-**cheat.garrison**: when active will create a game world without defenses for fortifications. Makes it easier to test some of them and may break others.
-
-**cheat.monster**: if active all random battles will feature one of these for easier testing.
-
 **cheat.period**: will force a certain time of day during battles. Possible values are: morning, noon, evening, night.
-
-**cheat.map**: all random battles will feature this map instead of choosing one based on current location. See [[Maps]] for the supported values.
-
-**cheat.foes**: determines exact number of foes to appear on random encounters.
 
 **cheat.weather**: determines amount of rain. Possible values are: `dry`, `rain` and `storm`.
 
@@ -59,4 +47,8 @@ Below are descriptions for the less intuitive options:
 
 **cheat.temples**: when this line is present Temples will automatically unlock as you approach them.
 
-**cheat.labor**: when selecting work form the town management screen, those are done automatically.
+**cheat.doors**: bypasses hidden doors, door traps, locked and heavy doors.
+
+# Advanced debugging
+
+These options cover basic testing scenarios. If you are working on the code, the class `javelin.Debug` facilitates a lot of more advanced debugging work: including common hooks to game events and common operations.
