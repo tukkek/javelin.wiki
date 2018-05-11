@@ -35,6 +35,8 @@ There are other tools that are not options but can help in testing the game. For
 
 Below are descriptions for the less intuitive options:
 
+**cheat.combat**: if present, will disable combat in the game, often assuming a victory instead.
+
 **Resources**: `cheat.gold` gives that amount gold to player Squads, `cheat.xp` does the same with experience points and `cheat.labor` will result in Town projects being completed as soon as they are manually started.
 
 **cheat.world**: when active will show the entire world screen.
@@ -51,4 +53,4 @@ Below are descriptions for the less intuitive options:
 
 # Advanced debugging
 
-These options cover basic testing scenarios. If you are working on the code, the class `javelin.Debug` facilitates a lot of more advanced debugging work: including common hooks to game events and common operations.
+These options cover basic testing scenarios. If you are working on the code, the class `javelin.Debug` facilitates a lot of more advanced debugging work: including hooks to game events and common operations.
