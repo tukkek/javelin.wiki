@@ -40,7 +40,7 @@ As more opinions about long-term artistic goals for the project come up this pag
 
 ## Inspiration
 
-Check out these amazing fantasy artists for inspiration:
+Check out these amazing fantasy artists for inspiration (some images may contain partial nudity):
 
 * [Bob Eggleton](https://imgur.com/a/mBSgjLM)
 * [Boris Vallejo and Julie Bell](https://imgur.com/gallery/W2Co1o6)
