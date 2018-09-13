@@ -38,6 +38,15 @@ Having said this much: I'm not an artist and I'm not the one to decide what styl
 
 As more opinions about long-term artistic goals for the project come up this page should be kept updated.
 
+## Inspiration
+
+Check out these amazing fantasy artists for inspiration:
+
+* [Bob Eggleton](https://imgur.com/a/mBSgjLM)
+* [Boris Vallejo and Julie Bell](https://imgur.com/gallery/W2Co1o6)
+* [Tony Diterlizzi](https://imgur.com/gallery/vBk8I)
+* [Weston T. Jones](https://imgur.com/gallery/pg3aR)
+
 # Communication
 
 Currently, the best way to communicate with the development team is through Discord. If you don't use or like Discord though you can always send in an email or make a post in our subreddit:
