@@ -24,7 +24,6 @@ There are other tools that are not options but can help in testing the game. For
     cheat.period=noon
     cheat.weather=storm
     cheat.season=summer
-    cheat.temples=unlock
     cheat.doors=unlock
 
 Below are descriptions for the less intuitive options:
@@ -40,8 +39,6 @@ Below are descriptions for the less intuitive options:
 **cheat.weather**: determines amount of rain. Possible values are: `dry`, `rain` and `storm`.
 
 **cheat.season**: accepts `spring`, `summer`, `autumn` and `winter` (obviously).
-
-**cheat.temples**: when this line is present Temples will automatically unlock as you approach them.
 
 **cheat.doors**: bypasses hidden doors, door traps, locked and heavy doors.
 
