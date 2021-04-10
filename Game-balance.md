@@ -1,0 +1,7 @@
+> The encounter rate in dungeons feels a bit high.  I can see at higher CR becoming very quickly exhausted of resources
+
+This is definitely something id be interesting in hearing more about but theres a couple things to keep in mind:
+
+1. the encounter rate is relative to dungeon size so bigger dungeons allow you to take more steps before triggering an encounter - so you should not really become "more or less exhausted of resources" on higher-level dungeons than lower ones
+2. its a delicate trade-off between being deliberately punishing and having those "breakthrough moments" where you find a Campsite (that is basically 95% unlimited healing) or an Exit that allows you to "save your progress" by leaving and coming back to the same location as before in the dungeon... if dungeons are not "hard", those rewarding moments become cheap and meaningless
+3. since you can always go farm lower-level dungeons and wildernesses for gold and xp safely, as soon as you get a couple levels going, there really shouldn't be any way to get hopelessly "stuck" because some of the content is too difficult for you to make meaningful progress... so its ok for dungeons to be "a bit difficult", if they're falling short of being "unfairly difficult"
