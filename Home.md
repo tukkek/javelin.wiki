@@ -1,9 +1,12 @@
-Welcome to the Javelin development wiki! You can find general information about the game here: http://javelinrl.wordpress.com/
+Welcome to the Javelin development wiki! For general information about the game, visit [the main website](http://javelinrl.wordpress.com/).
 
-Development information:
+**Contributing to the project**
 
-1. How to build the game https://raw.githubusercontent.com/tukkek/javelin/master/doc/BUILD.txt
-
+1. [[Development options]] (cheats)
 2. [[Contributing art]]
+3. How to build the game https://raw.githubusercontent.com/tukkek/javelin/master/doc/BUILD.txt
 
-3. [[Development options]] (cheats)
+**Other development topics**
+
+* [[Game balance]]
+
