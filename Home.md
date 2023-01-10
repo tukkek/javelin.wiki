@@ -13,4 +13,4 @@ Welcome to the Javelin development wiki! For general information about the game,
 **About the Open Gaming License (OGL)**
 
 * [Full text](https://opengamingfoundation.org/ogl.html) ([RTF](https://www.rpglibrary.org/articles/faqs/OGLv1.0a.rtf))
-* [Frequently asked questions](https://web.archive.org/web/20040307094152/http://www.wizards.com/default.asp?x=d20/oglfaq/20040123f) ([Mirror](https://www.rpglibrary.org/articles/faqs/ogl.php), [Mirror archive](https://archive.ph/WVMI3))
+* [Frequently asked questions](https://web.archive.org/web/20040307094152/http://www.wizards.com/default.asp?x=d20/oglfaq/20040123f) ([mirror](https://www.rpglibrary.org/articles/faqs/ogl.php), [mirror archive](https://archive.ph/WVMI3))
