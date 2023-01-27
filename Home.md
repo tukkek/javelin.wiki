@@ -4,7 +4,7 @@ Welcome to the Javelin development wiki! For general information about the game,
 
 1. [[Development options]] (cheats)
 2. [[Contributing art]]
-3. How to build the game https://raw.githubusercontent.com/tukkek/javelin/master/doc/BUILD.txt
+3. [How to build the game](https://raw.githubusercontent.com/tukkek/javelin/master/doc/BUILD.txt)
 
 ## Other development topics
 
